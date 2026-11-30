@@ -335,8 +335,8 @@ function renderNephron() {
 
 // ------------------------------------------------------------------ particles
 const PS = { list: [], last: 0, acc: 0, sacc: {}, raf: 0 };
-const SPEED = 110;  // px/s
-const SPAWN = 10;   // particles/s at filtration
+const SPEED = 55;   // px/s (slowed so students can follow)
+const SPAWN = 5;    // particles/s at filtration
 const MAXP = 320;
 
 function fateFor(seg) {
